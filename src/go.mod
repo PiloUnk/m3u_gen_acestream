@@ -10,7 +10,7 @@ require (
 	github.com/fatih/color v1.18.0
 	github.com/fynelabs/selfupdate v0.2.1
 	github.com/goccy/go-json v0.10.5
-	github.com/goccy/go-yaml v1.18.0
+	github.com/goccy/go-yaml v1.19.0
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/phuslu/log v1.0.120
 	github.com/samber/lo v1.51.0
